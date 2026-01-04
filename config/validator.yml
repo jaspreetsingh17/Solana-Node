@@ -1,0 +1,44 @@
+# Solana Validator Configuration
+# This file documents the configuration options - actual config is via CLI flags
+
+# Identity and Voting
+identity_keypair: /home/solana/validator-keypair.json
+vote_account: /home/solana/vote-account-keypair.json
+authorized_voter: /home/solana/authorized-voter-keypair.json
+
+# Network
+entrypoint:
+  - entrypoint.mainnet-beta.solana.com:8001
+  - entrypoint2.mainnet-beta.solana.com:8001
+  - entrypoint3.mainnet-beta.solana.com:8001
+  - entrypoint4.mainnet-beta.solana.com:8001
+  - entrypoint5.mainnet-beta.solana.com:8001
+
+expected_genesis_hash: 5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d
+
+# Performance
+accounts_db_caching: true
+accounts_index_memory_limit_mb: 50000
+limit_ledger_size: 50000000
+rocksdb_shred_compaction: fifo
+rocksdb_ledger_compression: lz4
+
+# RPC (if running as RPC node)
+rpc_port: 8899
+rpc_bind_address: 0.0.0.0
+full_rpc_api: true
+no_voting: false  # Set to true for RPC-only node
+
+# Private RPC settings
+private_rpc: false
+enable_rpc_transaction_history: true
+rpc_pubsub_enable_block_subscription: true
+
+# Snapshots
+snapshot_interval_slots: 500
+maximum_local_snapshot_age: 500
+no_snapshot_fetch: false
+
+# Logging
+log_level: info
+log_messages_bytes_limit: 10000000
