@@ -24,7 +24,7 @@ Solana is a high-performance blockchain requiring significant hardware resources
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-username/solana-validator-node.git
+git clone https://github.com/jaspreetsingh17/Solana-Node.git
 cd solana-validator-node
 chmod +x scripts/install.sh
 ./scripts/install.sh
